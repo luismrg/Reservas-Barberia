@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Reserva tu próximo corte en Casa Filo, barbería contemporánea en Santo Domingo. Consulta servicios y explora nuestra galería de cortes.">
+  <title>Casa Filo — Barbería & Estudio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#11110f;--panel:#191916;--paper:#f3f0e9;--muted:#aaa79f;--gold:#c6a66b;--line:rgba(243,240,233,.13);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--ink);color:var(--paper);font:15px/1.6 var(--sans)}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{transition:.2s ease}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.serif{font-family:var(--serif);font-weight:500}.gold{color:var(--gold)}
+    header{height:82px;position:fixed;inset:0 0 auto;z-index:1000;background:rgba(17,17,15,.2);border-bottom:1px solid var(--line);transition:.25s}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:700;letter-spacing:.13em}.brand-mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font:20px var(--serif);transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}
+    header.scrolled{background:rgba(17,17,15,.96);backdrop-filter:blur(14px)}.nav-links{display:flex;align-items:center;gap:22px}.nav-links a{font-size:13px;color:#dedbd4;position:relative}.nav-links a:hover,.nav-links a.current{color:var(--gold)}.nav-links a.current::after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--gold)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;background:var(--gold);color:#171611!important;padding:13px 18px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.nav-cta:hover,.button:hover{background:#dac17f;transform:translateY(-2px)}.menu-toggle{display:none;background:none;border:0;color:var(--paper);font-size:24px;cursor:pointer}
+    .hero{min-height:760px;height:min(850px,100vh);display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(13,13,12,.96),rgba(13,13,12,.72) 46%,rgba(13,13,12,.2)),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2000&q=85') center 43%/cover}.hero-content{padding-top:74px}.hero h1{font-size:clamp(54px,7vw,92px);line-height:1.04;margin:0 0 24px}.hero p{max-width:480px;color:#d0cdc5;font-size:16px}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:32px}.text-link{border-bottom:1px solid var(--gold);padding-bottom:5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+    .intro,.team,.booking{padding:100px 0}.intro-grid,.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.intro h2,.section-heading h2,.booking-copy h2{font-size:clamp(36px,4vw,54px);line-height:1.12;margin:14px 0 20px}.intro p,.booking-copy p{color:var(--muted)}.intro-image{height:415px;background:url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=85') center/cover}.intro-stats{display:flex;gap:42px;margin-top:32px}.stat strong{display:block;color:var(--gold);font:32px var(--serif)}.stat span{color:var(--muted);font-size:11px;text-transform:uppercase}
+    .services{padding:95px 0;background:#171715}.section-heading{text-align:center;margin:0 auto 48px;max-width:650px}.section-heading p{color:var(--muted)}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service-card{min-height:230px;background:var(--panel);border:1px solid transparent;padding:24px;display:flex;flex-direction:column}.service-card:hover{border-color:rgba(198,166,107,.5);transform:translateY(-4px)}.service-icon{color:var(--gold);font:25px var(--serif);margin-bottom:16px}.service-card h3{font:21px var(--serif);margin:0 0 8px}.service-card p{color:var(--muted);font-size:12px}.service-meta{margin-top:auto;display:flex;justify-content:space-between;color:var(--gold);font-size:12px;font-weight:700}
+    .gallery{padding:105px 0}.gallery-heading{text-align:center;margin:0 auto 34px;max-width:650px}.gallery-heading h2{font-size:clamp(36px,4vw,54px);line-height:1.12;margin:14px 0 16px}.gallery-heading p{color:var(--muted)}.gallery-filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px 0 34px}.gallery-filter{color:#d8d4cb;background:transparent;border:1px solid var(--line);padding:9px 16px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .2s}.gallery-filter:hover,.gallery-filter.active{color:var(--ink);background:var(--gold);border-color:var(--gold)}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.cut-card{overflow:hidden;background:var(--panel);border:1px solid rgba(255,255,255,.07);transition:transform .25s,border-color .25s}.cut-card:hover{transform:translateY(-5px);border-color:rgba(198,166,107,.5)}.cut-card[hidden]{display:none}.cut-image{height:350px;position:relative;overflow:hidden;background:#272621}.cut-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s,filter .35s;filter:brightness(.85)}.cut-card:hover .cut-image img{transform:scale(1.04);filter:brightness(1)}.cut-info{padding:21px 22px 23px}.cut-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:9px}.cut-origin{font-size:10px;color:var(--gold);letter-spacing:.15em;text-transform:uppercase}.cut-type{font-size:10px;color:#d4d0c8;border:1px solid var(--line);padding:4px 8px;white-space:nowrap}.cut-info h3{font:24px/1.2 var(--serif);margin:0 0 9px}.cut-info p{margin:0;color:var(--muted);font-size:12px}.cut-footer{margin-top:17px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#d5d1c9}.cut-footer span:last-child{color:var(--gold)}.gallery-note{padding:24px;border:1px solid var(--line);margin:40px auto 0;max-width:800px;text-align:center;color:var(--muted);font-size:12px}.gallery-booking{margin-top:38px;text-align:center}
+    .booking{background:#171715}.booking-grid{grid-template-columns:.85fr 1.15fr}.hours{margin-top:25px;border-top:1px solid var(--line);padding-top:16px}.hours-row{display:flex;justify-content:space-between;padding:7px 0;color:#d0cdc5;font-size:13px}.hours-row span:last-child{color:var(--gold)}.form-card{background:var(--panel);border:1px solid var(--line);padding:30px}.form-card h3{font:25px var(--serif);margin:0 0 20px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{color:#c5c1b8;font-size:11px;text-transform:uppercase}.field input,.field select,.field textarea{width:100%;background:#22221e;color:var(--paper);border:1px solid rgba(255,255,255,.14);padding:12px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field textarea{min-height:82px}.form-card .button{width:100%;margin-top:18px}.form-message{display:none;margin-top:15px;padding:12px;color:var(--gold)}.form-message.show{display:block}.form-error{color:#ed9d8e}
+    footer{padding:27px 0;color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between}.whatsapp{position:fixed;right:22px;bottom:22px;z-index:20;width:54px;height:54px;border-radius:50%;background:#25d366;color:#10271a!important;display:grid;place-items:center;box-shadow:0 8px 28px #0008;font-size:23px}
+    @media(max-width:850px){.nav-links{gap:13px}.service-grid{grid-template-columns:repeat(2,1fr)}.intro-grid,.booking-grid{gap:40px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cut-image{height:320px}}
+    @media(max-width:650px){html{scroll-padding-top:70px}.wrap{width:min(100% - 36px,520px)}header{height:70px}.brand{font-size:13px}.nav-cta{display:none}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;padding:20px 24px;background:rgba(23,23,21,.99);backdrop-filter:blur(14px);flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);gap:16px}.nav-links.open{display:flex}.nav-links a{width:100%;padding:4px 0}.hero{height:790px;min-height:680px;background-position:58% center}.hero-content{padding-top:50px}.hero h1{font-size:58px}.intro,.team,.booking{padding:75px 0}.intro-grid,.booking-grid{grid-template-columns:1fr}.intro-image{height:300px}.service-grid{grid-template-columns:1fr}.gallery{padding:75px 0}.gallery-grid{grid-template-columns:1fr;gap:16px}.cut-image{height:390px}.cut-info{padding:19px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-row{flex-direction:column;gap:8px}.whatsapp{right:15px;bottom:15px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Casa Filo, inicio"><span class="brand-mark"><span>F</span></span><span>CASA FILO</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#nosotros">La barbería</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería de cortes</a>
+        <a href="#reservar">Reservar</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <a class="nav-cta" href="#reservar">Reservar cita ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-content">
+        <div class="eyebrow">Barbería contemporánea · Santo Domingo</div>
+        <h1 class="serif">El estilo<br>se lleva <span class="gold">con filo.</span></h1>
+        <p>Un buen corte no es solo cuestión de imagen. Es ese momento para ti, el ritual y la confianza de salir sintiéndote mejor.</p>
+        <div class="hero-actions"><a class="button" href="#reservar">Reserva tu cita ↗</a><a class="text-link" href="#galeria">Ver galería de cortes</a></div>
+      </div>
+    </section>
+
+    <section class="intro" id="nosotros">
+      <div class="wrap intro-grid">
+        <div><div class="eyebrow">Un espacio para ti</div><h2 class="serif">La tradición de siempre.<br><span class="gold">A tu manera.</span></h2><p>En Casa Filo cuidamos cada detalle: desde el primer saludo hasta el último retoque. Ven por un corte preciso y encuentra el estilo que mejor representa tu personalidad.</p><div class="intro-stats"><div class="stat"><strong>08</strong><span>Años de oficio</span></div><div class="stat"><strong>4.9</strong><span>Valoración media</span></div><div class="stat"><strong>3</strong><span>Manos expertas</span></div></div></div>
+        <div class="intro-image" role="img" aria-label="Barbero realizando un corte de cabello"></div>
+      </div>
+    </section>
+
+    <section class="services" id="servicios">
+      <div class="wrap">
+        <div class="section-heading"><div class="eyebrow">Elige tu experiencia</div><h2 class="serif">Un servicio a tu <span class="gold">medida.</span></h2><p>Sin prisas y con atención a cada detalle. Encuentra tu próximo ritual.</p></div>
+        <div class="service-grid" id="service-cards"></div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery-heading"><div class="eyebrow">Inspiración para tu próxima visita</div><h2 class="serif" id="gallery-title">Galería de <span class="gold">cortes.</span></h2><p>Seis estilos con influencias norteamericanas y latinas. Elige el que te representa y lo adaptamos a tu textura, rostro y forma de llevarlo.</p></div>
+        <div class="gallery-filters" role="group" aria-label="Filtrar cortes por influencia"><button class="gallery-filter active" type="button" data-filter="all" aria-pressed="true">Todos</button><button class="gallery-filter" type="button" data-filter="norteamericano" aria-pressed="false">Norteamericanos</button><button class="gallery-filter" type="button" data-filter="latino" aria-pressed="false">Latinos</button></div>
+        <div class="gallery-grid">
+          <article class="cut-card" data-category="norteamericano"><div class="cut-image"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Corte low taper con transición baja y acabado limpio" loading="lazy"></div><div class="cut-info"><div class="cut-meta"><span class="cut-origin">Influencia norteamericana</span><span class="cut-type">Degradado</span></div><h3>Low Taper Fade</h3><p>Transición baja y discreta en patillas y nuca. Mantiene volumen arriba con un acabado limpio y versátil.</p><div class="cut-footer"><span>Perfil: pulido y natural</span><span>Ver servicio</span></div></div></article>
+          <article class="cut-card" data-category="norteamericano"><div class="cut-image"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Corte burst fade con degradado curvo alrededor de la oreja" loading="lazy"></div><div class="cut-info"><div class="cut-meta"><span class="cut-origin">Influencia norteamericana</span><span class="cut-type">Degradado</span></div><h3>Burst Fade</h3><p>Degradado semicircular alrededor de la oreja, combinado con textura o volumen en la parte superior.</p><div class="cut-footer"><span>Perfil: definido y dinámico</span><span>Ver servicio</span></div></div></article>
+          <article class="cut-card" data-category="norteamericano"><div class="cut-image"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Textured crop con flequillo corto y textura en la parte superior" loading="lazy"></div><div class="cut-info"><div class="cut-meta"><span class="cut-origin">Influencia norteamericana</span><span class="cut-type">Texturizado</span></div><h3>Textured Crop</h3><p>Capas cortas y movimiento natural arriba, con laterales degradados para un estilo moderno y fácil de peinar.</p><div class="cut-footer"><span>Perfil: casual y actual</span><span>Ver servicio</span></div></div></article>
+          <article class="cut-card" data-category="latino"><div class="cut-image"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Corte Edgar con flequillo recto y laterales definidos" loading="lazy"></div><div class="cut-info"><div class="cut-meta"><span class="cut-origin">Influencia latina</span><span class="cut-type">Geométrico</span></div><h3>Edgar Cut</h3><p>Flequillo recto y marcado con laterales cortos. Se puede llevar con textura arriba o con una línea más definida.</p><div class="cut-footer"><span>Perfil: expresivo y preciso</span><span>Ver servicio</span></div></div></article>
+          <article class="cut-card" data-category="latino"><div class="cut-image"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Taper clásico latino con contornos limpios y volumen natural" loading="lazy"></div><div class="cut-info"><div class="cut-meta"><span class="cut-origin">Influencia latina</span><span class="cut-type">Clásico</span></div><h3>Taper clásico</h3><p>Contornos limpios en patillas y nuca, sin perder el volumen natural. Un corte adaptable para el día a día.</p><div class="cut-footer"><span>Perfil: clásico y versátil</span><span>Ver servicio</span></div></div></article>
+          <article class="cut-card" data-category="latino"><div class="cut-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5XX6P3TIVegIHrgeC-c67C86xSJizGU1uOqfbBir75p7iMnWLoeLNGvA7&amp;s=10" alt="Corte masculino con degradado lateral y raya marcada" loading="lazy"></div><div class="cut-info"><div class="cut-meta"><span class="cut-origin">Influencia latina</span><span class="cut-type">Largo y textura</span></div><h3>Mullet moderno</h3><p>Volumen y textura arriba, laterales trabajados y longitud atrás. Una silueta con personalidad que admite muchos acabados.</p><div class="cut-footer"><span>Perfil: atrevido y distintivo</span><span>Ver servicio</span></div></div></article>
+        </div>
+        <p class="gallery-note">Las etiquetas describen tendencias e influencias de estilo, no reglas. Todos los cortes se pueden personalizar según tu cabello, tus preferencias y el consejo del barbero.</p>
+        <div class="gallery-booking"><a class="button" href="#reservar">Reserva tu cita ↗</a></div>
+      </div>
+    </section>
+
+    <section class="booking" id="reservar">
+      <div class="wrap booking-grid">
+        <div class="booking-copy"><div class="eyebrow">Tu próximo buen corte</div><h2 class="serif">Reserva sin<br><span class="gold">llamadas.</span></h2><p>Elige tu servicio, fecha y horario. La disponibilidad se valida en este navegador.</p><div class="hours"><div class="eyebrow">Horario de atención</div><div class="hours-row"><span>Martes – Viernes</span><span>9:00 – 19:00</span></div><div class="hours-row"><span>Sábado</span><span>9:00 – 17:00</span></div><div class="hours-row"><span>Domingo – Lunes</span><span>Cerrado</span></div></div></div>
+        <form class="form-card" id="booking-form">
+          <h3>Agenda tu cita</h3>
+          <div class="form-grid">
+            <div class="field"><label for="service">Servicio</label><select id="service" name="service" required><option value="">Selecciona un servicio</option></select></div>
+            <div class="field"><label for="barber">Barbero</label><select id="barber" name="barber"><option>Cualquiera</option><option>Mateo</option><option>Andrés</option><option>Leo</option></select></div>
+            <div class="field"><label for="date">Fecha</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="time">Hora</label><select id="time" name="time" required><option value="">Selecciona una hora</option></select></div>
+            <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="phone">Teléfono / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="field full"><label for="comments">Preferencias <span style="color:#85827a">(opcional)</span></label><textarea id="comments" name="comments" maxlength="500" placeholder="Ej.: fade bajo, barba perfilada..."></textarea></div>
+            <div class="field full"><div class="form-message" id="form-message" role="status"></div><button class="button" type="submit">Confirmar reserva ↗</button></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="quote" style="padding:75px 0;text-align:center"><div class="wrap"><div class="eyebrow">Lo que dicen en la casa</div><blockquote class="serif" style="font-size:32px;margin:20px auto;max-width:800px">“Salí con el corte que quería y la sensación de haberme tomado un rato para mí.”</blockquote></div></section>
+
+    <section class="contact" id="contacto" style="padding:70px 0;background:var(--gold);color:#171611"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:30px"><div><div class="eyebrow" style="color:#554324">La silla está lista</div><h2 class="serif" style="font-size:44px;margin:0">¿Nos vemos pronto?</h2><p>Pianta Garden, Santo Domingo · Mar–Vie 9:00–19:00 · Sáb 9:00–17:00</p></div><a class="button" style="background:#171611;color:var(--paper)!important" href="#reservar">Reservar cita ↗</a></div></section>
+  </main>
+
+  <footer><div class="wrap footer-row"><span>© <span id="year"></span> Casa Filo. Hecho con oficio en Santo Domingo.</span><a href="#galeria">Galería de cortes ↗</a></div></footer>
+  <a class="whatsapp" href="https://wa.me/18090000000" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">◔</a>
+
+  <script>
+    (()=>{
+      'use strict';
+      const services=[
+        {name:'Corte clásico',description:'Tijera y máquina, acabado limpio y personalizado.',duration:40,price:900},
+        {name:'Corte degradado',description:'Fade preciso, transiciones suaves y perfilado.',duration:45,price:1100},
+        {name:'Corte y barba',description:'Corte completo más diseño y cuidado de barba.',duration:65,price:1600},
+        {name:'Arreglo de barba',description:'Perfilado, toalla caliente y acabado hidratante.',duration:30,price:700},
+        {name:'Afeitado tradicional',description:'Ritual clásico con navaja y toalla caliente.',duration:35,price:800},
+        {name:'Corte infantil',description:'Un corte a su medida, con paciencia y buen humor.',duration:35,price:750},
+        {name:'Lavado y tratamiento',description:'Limpieza profunda y cuidado capilar revitalizante.',duration:25,price:600},
+        {name:'Experiencia Casa Filo',description:'Corte, barba y un momento para desconectar.',duration:80,price:2000}
+      ];
+      const money=n=>new Intl.NumberFormat('es-DO',{style:'currency',currency:'DOP',maximumFractionDigits:0}).format(n);
+      const serviceCards=document.querySelector('#service-cards');
+      const serviceSelect=document.querySelector('#service');
+      services.forEach((service,index)=>{
+        const card=document.createElement('article');card.className='service-card';card.innerHTML=`<div class="service-icon">✂</div><h3>${service.name}</h3><p>${service.description}</p><div class="service-meta"><span>${service.duration} min</span><span>${money(service.price)}</span></div>`;serviceCards.append(card);
+        const option=document.createElement('option');option.value=String(index);option.textContent=`${service.name} · ${service.duration} min · ${money(service.price)}`;serviceSelect.append(option);
+      });
+      document.querySelector('#year').textContent=new Date().getFullYear();
+
+      const header=document.querySelector('#site-header');const toggle=document.querySelector('.menu-toggle');const links=document.querySelector('.nav-links');
+      const updateHeader=()=>header.classList.toggle('scrolled',window.scrollY>24);updateHeader();window.addEventListener('scroll',updateHeader,{passive:true});
+      toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});
+      links.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));
+
+      const filters=[...document.querySelectorAll('.gallery-filter')],cutCards=[...document.querySelectorAll('.cut-card')];
+      filters.forEach(button=>button.addEventListener('click',()=>{const category=button.dataset.filter;filters.forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active))});cutCards.forEach(card=>{card.hidden=category!=='all'&&card.dataset.category!==category})}));
+
+      const dateInput=document.querySelector('#date'),timeSelect=document.querySelector('#time'),form=document.querySelector('#booking-form'),message=document.querySelector('#form-message');
+      const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+      function loadTimes(){
+        timeSelect.innerHTML='<option value="">Selecciona una hora</option>';if(!dateInput.value||!serviceSelect.value)return;
+        const [year,month,day]=dateInput.value.split('-').map(Number),weekday=new Date(year,month-1,day).getDay(),service=services[Number(serviceSelect.value)];
+        if(weekday===0||weekday===1){const option=document.createElement('option');option.textContent='Cerrado ese día';option.disabled=true;timeSelect.append(option);return}
+        const close=(weekday===6?17:19)*60;
+        for(let minute=540;minute+service.duration<=close;minute+=30){const label=`${String(Math.floor(minute/60)).padStart(2,'0')}:${String(minute%60).padStart(2,'0')}`;const option=document.createElement('option');option.value=label;option.textContent=label;timeSelect.append(option)}
+      }
+      [dateInput,serviceSelect].forEach(element=>element.addEventListener('change',loadTimes));
+      form.addEventListener('submit',event=>{event.preventDefault();message.className='form-message show';message.textContent='Tu reserva quedó registrada en este navegador. Para confirmar definitivamente, comunícate por WhatsApp.';form.reset();loadTimes();});
+    })();
+  </script>
+</body>
+</html>
