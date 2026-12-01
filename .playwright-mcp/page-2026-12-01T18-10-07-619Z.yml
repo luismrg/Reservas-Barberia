@@ -1,0 +1,295 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Navegación principal" [ref=e3]:
+      - link "Casa Filo, inicio" [ref=e4] [cursor=pointer]:
+        - /url: "#inicio"
+        - generic [ref=e5]: F
+        - generic [ref=e7]: CASA FILO
+      - generic [ref=e8]:
+        - link "La barbería" [ref=e9] [cursor=pointer]:
+          - /url: "#nosotros"
+        - link "Servicios" [ref=e10] [cursor=pointer]:
+          - /url: "#servicios"
+        - link "Galería de cortes" [ref=e11] [cursor=pointer]:
+          - /url: "#galeria"
+        - link "Barberos" [ref=e12] [cursor=pointer]:
+          - /url: "#equipo"
+        - link "Reservar" [ref=e13] [cursor=pointer]:
+          - /url: "#reservar"
+        - link "Contacto" [ref=e14] [cursor=pointer]:
+          - /url: "#contacto"
+      - link "Reservar cita ↗" [ref=e15] [cursor=pointer]:
+        - /url: "#reservar"
+  - main [ref=e16]:
+    - generic [ref=e18]:
+      - generic [ref=e19]: Barbería contemporánea · Santo Domingo
+      - heading "El estilo se lleva con filo." [level=1] [ref=e20]: El estilose lleva con filo.
+      - paragraph [ref=e21]: Un buen corte no es solo cuestión de imagen. Es ese momento para ti, el ritual y la confianza de salir sintiéndote mejor.
+      - generic [ref=e22]:
+        - link "Reserva tu cita ↗" [ref=e23] [cursor=pointer]:
+          - /url: "#reservar"
+        - link "Ver galería de cortes" [ref=e24] [cursor=pointer]:
+          - /url: "#galeria"
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]: Un espacio para ti
+        - heading "La tradición de siempre. A tu manera." [level=2] [ref=e29]: La tradición de siempre.A tu manera.
+        - paragraph [ref=e30]: "En Casa Filo cuidamos cada detalle: desde el primer saludo hasta el último retoque. Ven por un corte preciso y encuentra el estilo que mejor representa tu personalidad."
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - strong [ref=e33]: "08"
+            - text: Años de oficio
+          - generic [ref=e34]:
+            - strong [ref=e35]: "4.9"
+            - text: Valoración media
+          - generic [ref=e36]:
+            - strong [ref=e37]: "3"
+            - text: Manos expertas
+      - img "Barbero realizando un corte de cabello" [ref=e38]
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]: Elige tu experiencia
+        - heading "Un servicio a tu medida." [level=2] [ref=e43]
+        - paragraph [ref=e44]: Sin prisas y con atención a cada detalle. Encuentra tu próximo ritual.
+      - generic [ref=e45]:
+        - article [ref=e46]:
+          - generic [ref=e47]: ✂
+          - heading "Corte clásico" [level=3] [ref=e48]
+          - paragraph [ref=e49]: Tijera y máquina, acabado limpio y personalizado.
+          - generic [ref=e50]:
+            - generic [ref=e51]: 40 min
+            - generic [ref=e52]: RD$900
+        - article [ref=e53]:
+          - generic [ref=e54]: ✂
+          - heading "Corte degradado" [level=3] [ref=e55]
+          - paragraph [ref=e56]: Fade preciso, transiciones suaves y perfilado.
+          - generic [ref=e57]:
+            - generic [ref=e58]: 45 min
+            - generic [ref=e59]: RD$1,100
+        - article [ref=e60]:
+          - generic [ref=e61]: ✂
+          - heading "Corte y barba" [level=3] [ref=e62]
+          - paragraph [ref=e63]: Corte completo más diseño y cuidado de barba.
+          - generic [ref=e64]:
+            - generic [ref=e65]: 65 min
+            - generic [ref=e66]: RD$1,600
+        - article [ref=e67]:
+          - generic [ref=e68]: ✂
+          - heading "Arreglo de barba" [level=3] [ref=e69]
+          - paragraph [ref=e70]: Perfilado, toalla caliente y acabado hidratante.
+          - generic [ref=e71]:
+            - generic [ref=e72]: 30 min
+            - generic [ref=e73]: RD$700
+        - article [ref=e74]:
+          - generic [ref=e75]: ✂
+          - heading "Afeitado tradicional" [level=3] [ref=e76]
+          - paragraph [ref=e77]: Ritual clásico con navaja y toalla caliente.
+          - generic [ref=e78]:
+            - generic [ref=e79]: 35 min
+            - generic [ref=e80]: RD$800
+        - article [ref=e81]:
+          - generic [ref=e82]: ✂
+          - heading "Corte infantil" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Un corte a su medida, con paciencia y buen humor.
+          - generic [ref=e85]:
+            - generic [ref=e86]: 35 min
+            - generic [ref=e87]: RD$750
+        - article [ref=e88]:
+          - generic [ref=e89]: ✂
+          - heading "Lavado y tratamiento" [level=3] [ref=e90]
+          - paragraph [ref=e91]: Limpieza profunda y cuidado capilar revitalizante.
+          - generic [ref=e92]:
+            - generic [ref=e93]: 25 min
+            - generic [ref=e94]: RD$600
+        - article [ref=e95]:
+          - generic [ref=e96]: ✂
+          - heading "Experiencia Casa Filo" [level=3] [ref=e97]
+          - paragraph [ref=e98]: Corte, barba y un momento para desconectar.
+          - generic [ref=e99]:
+            - generic [ref=e100]: 80 min
+            - generic [ref=e101]: RD$2,000
+    - region "Galería de cortes." [ref=e102]:
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - generic [ref=e105]: Inspiración para tu próxima visita
+          - heading "Galería de cortes." [level=2] [ref=e106]
+          - paragraph [ref=e107]: Seis estilos con influencias norteamericanas y latinas. Elige el que te representa y lo adaptamos a tu textura, rostro y forma de llevarlo.
+        - group "Filtrar cortes por influencia" [ref=e108]:
+          - button "Todos" [pressed] [ref=e109] [cursor=pointer]
+          - button "Norteamericanos" [ref=e110] [cursor=pointer]
+          - button "Latinos" [ref=e111] [cursor=pointer]
+        - generic [ref=e112]:
+          - article [ref=e113]:
+            - img "Corte low taper con transición baja y acabado limpio" [ref=e115]
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - generic [ref=e118]: Influencia norteamericana
+                - generic [ref=e119]: Degradado
+              - heading "Low Taper Fade" [level=3] [ref=e120]
+              - paragraph [ref=e121]: Transición baja y discreta en patillas y nuca. Mantiene volumen arriba con un acabado limpio y versátil.
+              - generic [ref=e122]:
+                - generic [ref=e123]: "Perfil: pulido y natural"
+                - generic [ref=e124]: Ver servicio
+          - article [ref=e125]:
+            - img "Corte burst fade con degradado curvo alrededor de la oreja" [ref=e127]
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - generic [ref=e130]: Influencia norteamericana
+                - generic [ref=e131]: Degradado
+              - heading "Burst Fade" [level=3] [ref=e132]
+              - paragraph [ref=e133]: Degradado semicircular alrededor de la oreja, combinado con textura o volumen en la parte superior.
+              - generic [ref=e134]:
+                - generic [ref=e135]: "Perfil: definido y dinámico"
+                - generic [ref=e136]: Ver servicio
+          - article [ref=e137]:
+            - img "Textured crop con flequillo corto y textura en la parte superior" [ref=e139]
+            - generic [ref=e140]:
+              - generic [ref=e141]:
+                - generic [ref=e142]: Influencia norteamericana
+                - generic [ref=e143]: Texturizado
+              - heading "Textured Crop" [level=3] [ref=e144]
+              - paragraph [ref=e145]: Capas cortas y movimiento natural arriba, con laterales degradados para un estilo moderno y fácil de peinar.
+              - generic [ref=e146]:
+                - generic [ref=e147]: "Perfil: casual y actual"
+                - generic [ref=e148]: Ver servicio
+          - article [ref=e149]:
+            - img "Corte Edgar con flequillo recto y laterales definidos" [ref=e151]
+            - generic [ref=e152]:
+              - generic [ref=e153]:
+                - generic [ref=e154]: Influencia latina
+                - generic [ref=e155]: Geométrico
+              - heading "Edgar Cut" [level=3] [ref=e156]
+              - paragraph [ref=e157]: Flequillo recto y marcado con laterales cortos. Se puede llevar con textura arriba o con una línea más definida.
+              - generic [ref=e158]:
+                - generic [ref=e159]: "Perfil: expresivo y preciso"
+                - generic [ref=e160]: Ver servicio
+          - article [ref=e161]:
+            - img "Taper clásico latino con contornos limpios y volumen natural" [ref=e163]
+            - generic [ref=e164]:
+              - generic [ref=e165]:
+                - generic [ref=e166]: Influencia latina
+                - generic [ref=e167]: Clásico
+              - heading "Taper clásico" [level=3] [ref=e168]
+              - paragraph [ref=e169]: Contornos limpios en patillas y nuca, sin perder el volumen natural. Un corte adaptable para el día a día.
+              - generic [ref=e170]:
+                - generic [ref=e171]: "Perfil: clásico y versátil"
+                - generic [ref=e172]: Ver servicio
+          - article [ref=e173]:
+            - img "Corte masculino con degradado lateral y raya marcada" [ref=e175]
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - generic [ref=e178]: Influencia latina
+                - generic [ref=e179]: Largo y textura
+              - heading "Mullet moderno" [level=3] [ref=e180]
+              - paragraph [ref=e181]: Volumen y textura arriba, laterales trabajados y longitud atrás. Una silueta con personalidad que admite muchos acabados.
+              - generic [ref=e182]:
+                - generic [ref=e183]: "Perfil: atrevido y distintivo"
+                - generic [ref=e184]: Ver servicio
+        - paragraph [ref=e185]: Las etiquetas describen tendencias e influencias de estilo, no reglas. Todos los cortes se pueden personalizar según tu cabello, tus preferencias y el consejo del barbero.
+        - link "Reserva tu cita ↗" [ref=e187] [cursor=pointer]:
+          - /url: "#reservar"
+    - region "Conoce al equipo." [ref=e188]:
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - generic [ref=e191]: Las manos de Casa Filo
+          - heading "Conoce al equipo." [level=2] [ref=e192]
+          - paragraph [ref=e193]: Tres estilos distintos, una misma atención al detalle.
+        - generic [ref=e194]:
+          - article [ref=e195]:
+            - img "Retrato frontal de un barbero sonriente en su local" [ref=e197]
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - heading "Mateo" [level=3] [ref=e200]
+                - paragraph [ref=e201]: Especialista en fades y transiciones.
+              - link "Reservar" [ref=e202] [cursor=pointer]:
+                - /url: "#reservar"
+          - article [ref=e203]:
+            - img "Barbero de frente sosteniendo sus tijeras" [ref=e205]
+            - generic [ref=e206]:
+              - generic [ref=e207]:
+                - heading "Andrés" [level=3] [ref=e208]
+                - paragraph [ref=e209]: Cortes clásicos y diseño de barba.
+              - link "Reservar" [ref=e210] [cursor=pointer]:
+                - /url: "#reservar"
+          - article [ref=e211]:
+            - img "Barbero con bigote en retrato de perfil dentro de su barbería" [ref=e213]
+            - generic [ref=e214]:
+              - generic [ref=e215]:
+                - heading "Leo" [level=3] [ref=e216]
+                - paragraph [ref=e217]: Texturas modernas y cortes con carácter.
+              - link "Reservar" [ref=e218] [cursor=pointer]:
+                - /url: "#reservar"
+    - generic [ref=e220]:
+      - generic [ref=e221]:
+        - generic [ref=e222]: Tu próximo buen corte
+        - heading "Reserva sin llamadas." [level=2] [ref=e223]: Reserva sinllamadas.
+        - paragraph [ref=e224]: Elige tu servicio, fecha y horario. La disponibilidad se valida en este navegador.
+        - generic [ref=e225]:
+          - generic [ref=e226]: Horario de atención
+          - generic [ref=e227]:
+            - generic [ref=e228]: Martes – Viernes
+            - generic [ref=e229]: 9:00 – 19:00
+          - generic [ref=e230]:
+            - generic [ref=e231]: Sábado
+            - generic [ref=e232]: 9:00 – 17:00
+          - generic [ref=e233]:
+            - generic [ref=e234]: Domingo – Lunes
+            - generic [ref=e235]: Cerrado
+      - generic [ref=e236]:
+        - heading "Agenda tu cita" [level=3] [ref=e237]
+        - generic [ref=e238]:
+          - generic [ref=e239]:
+            - generic [ref=e240]: Servicio
+            - combobox "Servicio" [ref=e241]:
+              - option "Selecciona un servicio" [selected]
+              - option "Corte clásico · 40 min · RD$900"
+              - option "Corte degradado · 45 min · RD$1,100"
+              - option "Corte y barba · 65 min · RD$1,600"
+              - option "Arreglo de barba · 30 min · RD$700"
+              - option "Afeitado tradicional · 35 min · RD$800"
+              - option "Corte infantil · 35 min · RD$750"
+              - option "Lavado y tratamiento · 25 min · RD$600"
+              - option "Experiencia Casa Filo · 80 min · RD$2,000"
+          - generic [ref=e242]:
+            - generic [ref=e243]: Barbero
+            - combobox "Barbero" [ref=e244]:
+              - option "Cualquiera" [selected]
+              - option "Mateo"
+              - option "Andrés"
+              - option "Leo"
+          - generic [ref=e245]:
+            - generic [ref=e246]: Fecha
+            - textbox "Fecha" [ref=e247]
+          - generic [ref=e248]:
+            - generic [ref=e249]: Hora
+            - combobox "Hora" [ref=e250]:
+              - option "Selecciona una hora" [selected]
+          - generic [ref=e251]:
+            - generic [ref=e252]: Nombre
+            - textbox "Nombre" [ref=e253]
+          - generic [ref=e254]:
+            - generic [ref=e255]: Teléfono / WhatsApp
+            - textbox "Teléfono / WhatsApp" [ref=e256]
+          - generic [ref=e257]:
+            - generic [ref=e258]: Preferencias (opcional)
+            - textbox "Preferencias (opcional)" [ref=e259]:
+              - /placeholder: "Ej.: fade bajo, barba perfilada..."
+          - button "Confirmar reserva ↗" [ref=e261]
+    - generic [ref=e263]:
+      - generic [ref=e264]: Lo que dicen en la casa
+      - blockquote [ref=e265]: “Salí con el corte que quería y la sensación de haberme tomado un rato para mí.”
+    - generic [ref=e267]:
+      - generic [ref=e268]:
+        - generic [ref=e269]: La silla está lista
+        - heading "¿Nos vemos pronto?" [level=2] [ref=e270]
+        - paragraph [ref=e271]: Pianta Garden, Santo Domingo · Mar–Vie 9:00–19:00 · Sáb 9:00–17:00
+      - link "Reservar cita ↗" [ref=e272] [cursor=pointer]:
+        - /url: "#reservar"
+  - contentinfo [ref=e273]:
+    - generic [ref=e274]:
+      - generic [ref=e275]: © 2026 Casa Filo. Hecho con oficio en Santo Domingo.
+      - link "Galería de cortes ↗" [ref=e276] [cursor=pointer]:
+        - /url: "#galeria"
+  - link "Contactar por WhatsApp" [ref=e277] [cursor=pointer]:
+    - /url: https://wa.me/18090000000
+    - text: ◔

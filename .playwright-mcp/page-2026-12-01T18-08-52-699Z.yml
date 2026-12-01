@@ -1,0 +1,544 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e6]:
+      - link [ref=e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e12]:
+        - button [ref=e13] [cursor=pointer]
+        - button "Join" [ref=e17] [cursor=pointer]
+        - button [ref=e20] [cursor=pointer]
+    - main [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e30]:
+          - paragraph [ref=e32] [cursor=pointer]: Any
+          - paragraph [ref=e37] [cursor=pointer]: Horizontal
+          - paragraph [ref=e42] [cursor=pointer]: Vertical
+          - paragraph [ref=e47] [cursor=pointer]: Square
+        - generic [ref=e51]:
+          - paragraph [ref=e53] [cursor=pointer]: Any
+          - paragraph [ref=e55] [cursor=pointer]: "0"
+          - paragraph [ref=e60] [cursor=pointer]: "1"
+          - paragraph [ref=e65] [cursor=pointer]: "2"
+          - paragraph [ref=e70] [cursor=pointer]: 3+
+        - generic [ref=e74]:
+          - paragraph [ref=e76] [cursor=pointer]: Any
+          - paragraph [ref=e81] [cursor=pointer]: Baby
+          - paragraph [ref=e86] [cursor=pointer]: Child
+          - paragraph [ref=e91] [cursor=pointer]: Teenager
+          - paragraph [ref=e96] [cursor=pointer]: Adult
+          - paragraph [ref=e101] [cursor=pointer]: Senior adult
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106] [cursor=pointer]
+            - slider [ref=e108] [cursor=pointer]
+            - slider [ref=e109] [cursor=pointer]
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - paragraph [ref=e112]: Minimum
+              - paragraph [ref=e113]: 1,080px
+            - generic [ref=e114]:
+              - paragraph [ref=e115]: Maximum
+              - paragraph [ref=e116]: 20,000px+
+        - generic [ref=e119]:
+          - generic [ref=e120]:
+            - generic [ref=e121] [cursor=pointer]
+            - slider [ref=e123] [cursor=pointer]
+            - slider [ref=e124] [cursor=pointer]
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - paragraph [ref=e127]: Minimum
+              - paragraph [ref=e128]: 1,080px
+            - generic [ref=e129]:
+              - paragraph [ref=e130]: Maximum
+              - paragraph [ref=e131]: 20,000px+
+        - generic [ref=e135]:
+          - button [ref=e136] [cursor=pointer]:
+            - textbox [ref=e142]:
+              - /placeholder: Enter hex code
+          - button [ref=e145] [cursor=pointer]:
+            - textbox [ref=e151]: "#000000"
+        - generic [ref=e155]:
+          - paragraph [ref=e157] [cursor=pointer]: Any
+          - paragraph [ref=e162] [cursor=pointer]: Last 24 hours
+          - paragraph [ref=e167] [cursor=pointer]: Last week
+          - paragraph [ref=e172] [cursor=pointer]: Last month
+          - paragraph [ref=e177] [cursor=pointer]: Last year
+        - main "main-content" [ref=e178]:
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - heading "Choose your language:" [level=5] [ref=e181]
+              - generic [ref=e183]:
+                - link "English English" [ref=e185] [cursor=pointer]:
+                  - /url: /search/barber%20portrait%20man/
+                  - generic [ref=e186]:
+                    - img "English" [ref=e187]
+                    - generic [ref=e188]: English
+                - link "Español Español" [ref=e189] [cursor=pointer]:
+                  - /url: /es-es/buscar/barber%20portrait%20man/
+                  - generic [ref=e190]:
+                    - img "Español" [ref=e191]
+                    - generic [ref=e192]: Español
+                - button [ref=e193] [cursor=pointer]
+            - heading "Free Barber Portrait Man Photos" [level=1] [ref=e200]
+            - generic [ref=e203]:
+              - link "Photos 10K" [ref=e205] [cursor=pointer]:
+                - /url: /search/barber%20portrait%20man/
+                - text: Photos
+                - generic [ref=e206]: 10K
+              - link "Videos 10K" [ref=e207] [cursor=pointer]:
+                - /url: /search/videos/barber%20portrait%20man/
+                - text: Videos
+                - generic [ref=e208]: 10K
+              - link "Users 10K" [ref=e209] [cursor=pointer]:
+                - /url: /search/users/barber%20portrait%20man/
+                - text: Users
+                - generic [ref=e210]: 10K
+            - generic [ref=e212]:
+              - button "Filters" [ref=e214] [cursor=pointer]
+              - generic [ref=e224]:
+                - link [ref=e226] [cursor=pointer]:
+                  - /url: /search/portrait%20man/
+                  - img "portrait man" [ref=e227]
+                  - generic [ref=e228]:
+                    - paragraph [ref=e229]: portrait man
+                    - paragraph [ref=e230]: 1M
+                - link [ref=e231] [cursor=pointer]:
+                  - /url: /search/barber%20haircut/
+                  - img "barber haircut" [ref=e232]
+                  - generic [ref=e233]:
+                    - paragraph [ref=e234]: barber haircut
+                    - paragraph [ref=e235]: 5K
+                - link [ref=e236] [cursor=pointer]:
+                  - /url: /search/barber/
+                  - img "barber" [ref=e237]
+                  - generic [ref=e238]:
+                    - paragraph [ref=e239]: barber
+                    - paragraph [ref=e240]: 7K
+                - link [ref=e241] [cursor=pointer]:
+                  - /url: /search/barber%20shop/
+                  - img "barber shop" [ref=e242]
+                  - generic [ref=e243]:
+                    - paragraph [ref=e244]: barber shop
+                    - paragraph [ref=e245]: 114K
+                - link [ref=e246] [cursor=pointer]:
+                  - /url: /search/barber%20cutting%20hair/
+                  - img "barber cutting hair" [ref=e247]
+                  - generic [ref=e248]:
+                    - paragraph [ref=e249]: barber cutting hair
+                    - paragraph [ref=e250]: 439K
+                - link [ref=e251] [cursor=pointer]:
+                  - /url: /search/men%20portrait/
+                  - img "men portrait" [ref=e252]
+                  - generic [ref=e253]:
+                    - paragraph [ref=e254]: men portrait
+                    - paragraph [ref=e255]: 865K
+                - link [ref=e256] [cursor=pointer]:
+                  - /url: /search/barbershop%20interior/
+                  - img "barbershop interior" [ref=e257]
+                  - generic [ref=e258]:
+                    - paragraph [ref=e259]: barbershop interior
+                    - paragraph [ref=e260]: 386K
+                - link [ref=e261] [cursor=pointer]:
+                  - /url: /search/man%20hair/
+                  - img "man hair" [ref=e262]
+                  - generic [ref=e263]:
+                    - paragraph [ref=e264]: man hair
+                    - paragraph [ref=e265]: 708K
+                - link [ref=e266] [cursor=pointer]:
+                  - /url: /search/male%20portrait/
+                  - img "male portrait" [ref=e267]
+                  - generic [ref=e268]:
+                    - paragraph [ref=e269]: male portrait
+                    - paragraph [ref=e270]: 913K
+                - link [ref=e271] [cursor=pointer]:
+                  - /url: /search/headshot%20man/
+                  - img "headshot man" [ref=e272]
+                  - generic [ref=e273]:
+                    - paragraph [ref=e274]: headshot man
+                    - paragraph [ref=e275]: 379K
+                - link [ref=e276] [cursor=pointer]:
+                  - /url: /search/portrait%20face/
+                  - img "portrait face" [ref=e277]
+                  - generic [ref=e278]:
+                    - paragraph [ref=e279]: portrait face
+                    - paragraph [ref=e280]: 864K
+                - link [ref=e281] [cursor=pointer]:
+                  - /url: /search/hairdresser/
+                  - img "hairdresser" [ref=e282]
+                  - generic [ref=e283]:
+                    - paragraph [ref=e284]: hairdresser
+                    - paragraph [ref=e285]: 5K
+                - link [ref=e286] [cursor=pointer]:
+                  - /url: /search/%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9/
+                  - img "طبيعة" [ref=e287]
+                  - generic [ref=e288]:
+                    - paragraph [ref=e289]: طبيعة
+                    - paragraph [ref=e290]: 5K
+            - generic [ref=e292]:
+              - generic [ref=e294]:
+                - generic [ref=e295]:
+                  - article [ref=e299]:
+                    - link [ref=e300] [cursor=pointer]:
+                      - /url: /photo/man-in-black-suit-jacket-doing-a-client-s-hair-3998402/
+                      - img "Free A bearded man receives a stylish beard trim at a modern barbershop. Stock Photo" [ref=e301]
+                    - generic:
+                      - button "Edit" [ref=e305] [cursor=pointer]
+                      - link "Download" [ref=e313] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/3998402/pexels-photo-3998402.jpeg?cs=srgb&dl=pexels-cottonbro-3998402.jpg&fm=jpg
+                  - generic [ref=e318]:
+                    - generic [ref=e320]:
+                      - link [ref=e321] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own barber portrait man content with Canva" [ref=e322]
+                      - link [ref=e323] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own barber portrait man content with Canva" [ref=e324]
+                      - link [ref=e325] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own barber portrait man content with Canva" [ref=e326]
+                      - link [ref=e327] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own barber portrait man content with Canva" [ref=e328]
+                    - link [ref=e329] [cursor=pointer]:
+                      - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                      - paragraph [ref=e332]: Bring your ideas to life with Canva AI
+                    - link "Get started for free" [ref=e333] [cursor=pointer]:
+                      - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgYmFyYmVyIHBvcnRyYWl0IG1hbiwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                  - article [ref=e339]:
+                    - link [ref=e340] [cursor=pointer]:
+                      - /url: /photo/man-sitting-on-barber-chair-inside-room-2174113/
+                      - img "Free Man seated in a barber chair surrounded by retro decor inside a classic barbershop. Stock Photo" [ref=e341]
+                    - generic:
+                      - button "Remove Background" [ref=e345] [cursor=pointer]
+                      - link "Download" [ref=e353] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/2174113/pexels-photo-2174113.jpeg?cs=srgb&dl=pexels-th2city-2174113.jpg&fm=jpg
+                  - article [ref=e360]:
+                    - link [ref=e361] [cursor=pointer]:
+                      - /url: /photo/young-man-getting-a-haircut-in-barbershop-35157693/
+                      - img "Free A young man in a barbershop receiving a haircut, showcasing modern grooming in a classic setting. Stock Photo" [ref=e362]
+                    - generic:
+                      - button "Add Text" [ref=e366] [cursor=pointer]
+                      - link "Download" [ref=e374] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/35157693/pexels-photo-35157693.jpeg?cs=srgb&dl=pexels-mk-photos-2155585436-35157693.jpg&fm=jpg
+                  - article [ref=e381]:
+                    - link [ref=e382] [cursor=pointer]:
+                      - /url: /photo/barber-standing-in-his-shop-in-front-of-a-chair-19225142/
+                      - img "Free A barber poses beside a chair in a stylish, modern barber shop interior. Stock Photo" [ref=e383]
+                    - generic:
+                      - button "Retouch" [ref=e387] [cursor=pointer]
+                      - link "Download" [ref=e395] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/19225142/pexels-photo-19225142.jpeg?cs=srgb&dl=pexels-marceloverfe-19225142.jpg&fm=jpg
+                  - generic [ref=e400]:
+                    - generic [ref=e401]:
+                      - generic [ref=e402]: ‌S‌p‌‌o‌‌‌n‌s‌‌o‌‌‌r‌e‌‌‌d‌‌‌ ‌‌‌P‌h‌‌‌o‌t‌o‌‌‌s‌‌‌
+                      - link [ref=e403] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3Rvcy9iYXJiZXIlMjBwb3J0cmFpdCUyMG1hbj91dG1fc291cmNlPXBleGVscyZ1dG1fbWVkaXVtPWFmZmlsaWF0ZSZ1dG1fY2FtcGFpZ249c3BvbnNvcmVkX3Bob3RvJnV0bV9jb250ZW50PXNycF9pbmxpbmVfbG9nbyZ1dG1fdGVybT1iYXJiZXIlMjBwb3J0cmFpdCUyMG1hbiIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6ImU5ZDkzZWU3LTViZWYtNDM4Ni1iNGE1LTJmODhkZWY5NzkwYyIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoiYmFyYmVyIHBvcnRyYWl0IG1hbiJ9fQ/
+                    - generic [ref=e407]:
+                      - link [ref=e408] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL3Nob3Qtb2YtYS1oYW5kc29tZS15b3VuZy1iYXJiZXItc3RhbmRpbmctYWxvbmUtaW4taGlzLXNhbG9uLWdtMTM2NTYwODAyMy00MzY0MTUyOTM_dXRtX3NvdXJjZT1wZXhlbHMmdXRtX21lZGl1bT1hZmZpbGlhdGUmdXRtX2NhbXBhaWduPXNwb25zb3JlZF9waG90byZ1dG1fY29udGVudD1zcnBfaW5saW5lX21lZGlhJnV0bV90ZXJtPWJhcmJlciUyMHBvcnRyYWl0JTIwbWFuIiwiZGF0YSI6eyJleHBlcmltZW50cyI6e30sInBhZ2VfbG9jYWxlIjoiZW4tVVMiLCJsb2NhdGlvbiI6ImdyaWQiLCJhZF9wYXJ0bmVyIjoiZ2V0dHkiLCJhZF9mb3JtYXQiOiJpbmxpbmUiLCJhZF9wbGFjZW1lbnQiOiJzZWFyY2hfZ3JpZCIsInBvc2l0aW9uIjoiMTAiLCJhZF9jcmVhdGl2ZSI6InBob3RvX3NlYXJjaF80IiwiYWRfYWN0aW9uIjoiY2xpY2siLCJhZF9pbXByZXNzaW9uX2lkIjoiZTlkOTNlZTctNWJlZi00Mzg2LWI0YTUtMmY4OGRlZjk3OTBjIiwibWVkaWFfdHlwZSI6InBob3RvIiwicXVlcnkiOiJiYXJiZXIgcG9ydHJhaXQgbWFuIn19/
+                      - link [ref=e409] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL3Bvc2l0aXZlLWJhcmJlci13aXRoLXNoYXJwLXNjaXNzb3JzLWdtMTI3Mjg5MDM4OS0zNzUwMzA0NzU_dXRtX3NvdXJjZT1wZXhlbHMmdXRtX21lZGl1bT1hZmZpbGlhdGUmdXRtX2NhbXBhaWduPXNwb25zb3JlZF9waG90byZ1dG1fY29udGVudD1zcnBfaW5saW5lX21lZGlhJnV0bV90ZXJtPWJhcmJlciUyMHBvcnRyYWl0JTIwbWFuIiwiZGF0YSI6eyJleHBlcmltZW50cyI6e30sInBhZ2VfbG9jYWxlIjoiZW4tVVMiLCJsb2NhdGlvbiI6ImdyaWQiLCJhZF9wYXJ0bmVyIjoiZ2V0dHkiLCJhZF9mb3JtYXQiOiJpbmxpbmUiLCJhZF9wbGFjZW1lbnQiOiJzZWFyY2hfZ3JpZCIsInBvc2l0aW9uIjoiMTAiLCJhZF9jcmVhdGl2ZSI6InBob3RvX3NlYXJjaF80IiwiYWRfYWN0aW9uIjoiY2xpY2siLCJhZF9pbXByZXNzaW9uX2lkIjoiZTlkOTNlZTctNWJlZi00Mzg2LWI0YTUtMmY4OGRlZjk3OTBjIiwibWVkaWFfdHlwZSI6InBob3RvIiwicXVlcnkiOiJiYXJiZXIgcG9ydHJhaXQgbWFuIn19/
+                      - link [ref=e410] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL2NvbmZpZGVudC1tb2Rlcm4tYmFyYmVyLWxvb2tpbmctYXQtY2FtZXJhLWdtMTI3MTczOTg2My0zNzQyMjY4ODk_dXRtX3NvdXJjZT1wZXhlbHMmdXRtX21lZGl1bT1hZmZpbGlhdGUmdXRtX2NhbXBhaWduPXNwb25zb3JlZF9waG90byZ1dG1fY29udGVudD1zcnBfaW5saW5lX21lZGlhJnV0bV90ZXJtPWJhcmJlciUyMHBvcnRyYWl0JTIwbWFuIiwiZGF0YSI6eyJleHBlcmltZW50cyI6e30sInBhZ2VfbG9jYWxlIjoiZW4tVVMiLCJsb2NhdGlvbiI6ImdyaWQiLCJhZF9wYXJ0bmVyIjoiZ2V0dHkiLCJhZF9mb3JtYXQiOiJpbmxpbmUiLCJhZF9wbGFjZW1lbnQiOiJzZWFyY2hfZ3JpZCIsInBvc2l0aW9uIjoiMTAiLCJhZF9jcmVhdGl2ZSI6InBob3RvX3NlYXJjaF80IiwiYWRfYWN0aW9uIjoiY2xpY2siLCJhZF9pbXByZXNzaW9uX2lkIjoiZTlkOTNlZTctNWJlZi00Mzg2LWI0YTUtMmY4OGRlZjk3OTBjIiwibWVkaWFfdHlwZSI6InBob3RvIiwicXVlcnkiOiJiYXJiZXIgcG9ydHJhaXQgbWFuIn19/
+                      - link [ref=e411] [cursor=pointer]:
+                        - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3RvL3RhdHRvb2VkLWJhcmlzdGEtcG9ydHJhaXQtc21pbGluZy1oaXBzdGVyLWJhcmJlci1oYXBweS1iYXJ0ZW5kZXItd2FpdGVyLW91dGRvb3ItZ20yMTQ4MzgzMTI5LTU2OTUwMTIwMD91dG1fc291cmNlPXBleGVscyZ1dG1fbWVkaXVtPWFmZmlsaWF0ZSZ1dG1fY2FtcGFpZ249c3BvbnNvcmVkX3Bob3RvJnV0bV9jb250ZW50PXNycF9pbmxpbmVfbWVkaWEmdXRtX3Rlcm09YmFyYmVyJTIwcG9ydHJhaXQlMjBtYW4iLCJkYXRhIjp7ImV4cGVyaW1lbnRzIjp7fSwicGFnZV9sb2NhbGUiOiJlbi1VUyIsImxvY2F0aW9uIjoiZ3JpZCIsImFkX3BhcnRuZXIiOiJnZXR0eSIsImFkX2Zvcm1hdCI6ImlubGluZSIsImFkX3BsYWNlbWVudCI6InNlYXJjaF9ncmlkIiwicG9zaXRpb24iOiIxMCIsImFkX2NyZWF0aXZlIjoicGhvdG9fc2VhcmNoXzQiLCJhZF9hY3Rpb24iOiJjbGljayIsImFkX2ltcHJlc3Npb25faWQiOiJlOWQ5M2VlNy01YmVmLTQzODYtYjRhNS0yZjg4ZGVmOTc5MGMiLCJtZWRpYV90eXBlIjoicGhvdG8iLCJxdWVyeSI6ImJhcmJlciBwb3J0cmFpdCBtYW4ifX0/
+                    - link [ref=e412] [cursor=pointer]:
+                      - /url: https://www.pexels.com/k/eyJkZXN0IjoiaHR0cHM6Ly93d3cuaXN0b2NrcGhvdG8uY29tL3Bob3Rvcy9iYXJiZXIlMjBwb3J0cmFpdCUyMG1hbj91dG1fc291cmNlPXBleGVscyZ1dG1fbWVkaXVtPWFmZmlsaWF0ZSZ1dG1fY2FtcGFpZ249c3BvbnNvcmVkX3Bob3RvJnV0bV9jb250ZW50PXNycF9pbmxpbmVfY291cG9uY29kZSZ1dG1fdGVybT1iYXJiZXIlMjBwb3J0cmFpdCUyMG1hbiIsImRhdGEiOnsiZXhwZXJpbWVudHMiOnt9LCJwYWdlX2xvY2FsZSI6ImVuLVVTIiwibG9jYXRpb24iOiJncmlkIiwiYWRfcGFydG5lciI6ImdldHR5IiwiYWRfZm9ybWF0IjoiaW5saW5lIiwiYWRfcGxhY2VtZW50Ijoic2VhcmNoX2dyaWQiLCJwb3NpdGlvbiI6IjEwIiwiYWRfY3JlYXRpdmUiOiJwaG90b19zZWFyY2hfNCIsImFkX2FjdGlvbiI6ImNsaWNrIiwiYWRfaW1wcmVzc2lvbl9pZCI6ImU5ZDkzZWU3LTViZWYtNDM4Ni1iNGE1LTJmODhkZWY5NzkwYyIsIm1lZGlhX3R5cGUiOiJwaG90byIsInF1ZXJ5IjoiYmFyYmVyIHBvcnRyYWl0IG1hbiJ9fQ/
+                      - img [ref=e415]:
+                        - generic [ref=e416]: Get 20% off with code PEXELS20 »
+                  - article [ref=e420]:
+                    - link [ref=e421] [cursor=pointer]:
+                      - /url: /photo/smiling-man-with-scissors-on-hand-5188606/
+                      - img "Free Black and white portrait of a smiling barber holding scissors in João Pessoa, Brazil. Stock Photo" [ref=e422]
+                    - generic:
+                      - button "Edit" [ref=e426] [cursor=pointer]
+                      - link "Download" [ref=e434] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/5188606/pexels-photo-5188606.jpeg?cs=srgb&dl=pexels-alexandre-saraiva-carniato-583650-5188606.jpg&fm=jpg
+                  - article [ref=e441]:
+                    - link [ref=e442] [cursor=pointer]:
+                      - /url: /photo/man-getting-a-haircut-4625630/
+                      - img "Free A man receives a haircut and trim in a professional barbershop setting with focus on style and detail. Stock Photo" [ref=e443]
+                    - generic:
+                      - button "Remove Background" [ref=e447] [cursor=pointer]
+                      - link "Download" [ref=e455] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/4625630/pexels-photo-4625630.jpeg?cs=srgb&dl=pexels-shkrabaanthony-4625630.jpg&fm=jpg
+                  - article [ref=e462]:
+                    - link [ref=e463] [cursor=pointer]:
+                      - /url: /photo/a-barber-wearing-apron-standing-a-mirror-while-looking-at-the-camera-12946033/
+                      - img "Free Portrait of a tattooed barber standing confidently in a vintage-style barber shop. Stock Photo" [ref=e464]
+                    - generic:
+                      - button "Remove Background" [ref=e468] [cursor=pointer]
+                      - link "Download" [ref=e476] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/12946033/pexels-photo-12946033.jpeg?cs=srgb&dl=pexels-jimmy-maffio-217425271-12946033.jpg&fm=jpg
+                  - link [ref=e481] [cursor=pointer]:
+                    - /url: /collections/portraits-rs32squ/
+                    - article [ref=e482]:
+                      - list [ref=e484]:
+                        - listitem [ref=e485]
+                        - listitem [ref=e487]
+                        - listitem [ref=e489]
+                      - generic [ref=e491]:
+                        - heading "Portraits" [level=4] [ref=e492]
+                        - paragraph [ref=e496]: "111"
+                  - article [ref=e500]:
+                    - link [ref=e501] [cursor=pointer]:
+                      - /url: /photo/outdoor-traditional-barber-shaving-older-man-32990272/
+                      - img "Free An older man receives a traditional shave outdoors from a barber. Stock Photo" [ref=e502]
+                    - generic:
+                      - button "Adjust Colors" [ref=e506] [cursor=pointer]
+                      - link "Download" [ref=e514] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/32990272/pexels-photo-32990272.jpeg?cs=srgb&dl=pexels-paratape-32990272.jpg&fm=jpg
+                  - article [ref=e521]:
+                    - link [ref=e522] [cursor=pointer]:
+                      - /url: /photo/barber-cutting-person-s-hair-2076930/
+                      - img "Free A professional barber expertly cutting a man's hair in a stylish barbershop setting. Stock Photo" [ref=e523]
+                    - generic:
+                      - button "Remove Background" [ref=e527] [cursor=pointer]
+                      - link "Download" [ref=e535] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/2076930/pexels-photo-2076930.jpeg?cs=srgb&dl=pexels-th2city-2076930.jpg&fm=jpg
+                  - article [ref=e542]:
+                    - link [ref=e543] [cursor=pointer]:
+                      - /url: /photo/a-grayscale-of-a-man-in-a-black-long-sleeved-shirt-holding-a-pair-of-scissors-5188619/
+                      - img "Free A dramatic black and white portrait of a man offering scissors, capturing a classic monochrome style. Stock Photo" [ref=e544]
+                    - generic:
+                      - button "Remove Background" [ref=e548] [cursor=pointer]
+                      - link "Download" [ref=e556] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/5188619/pexels-photo-5188619.jpeg?cs=srgb&dl=pexels-alexandre-saraiva-carniato-583650-5188619.jpg&fm=jpg
+                  - article [ref=e563]:
+                    - link [ref=e564] [cursor=pointer]:
+                      - /url: /photo/person-in-black-jumper-showing-his-fists-8552629/
+                      - img "Free Portrait of a barber indoors showing tattooed fists in a stylish shop. Stock Photo" [ref=e565]
+                    - generic:
+                      - button "Remove Background" [ref=e569] [cursor=pointer]
+                      - link "Download" [ref=e577] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/8552629/pexels-photo-8552629.jpeg?cs=srgb&dl=pexels-ej-agumbay-698816-8552629.jpg&fm=jpg
+                - generic [ref=e581]:
+                  - article [ref=e585]:
+                    - link [ref=e586] [cursor=pointer]:
+                      - /url: /photo/a-barber-with-tattoos-8552627/
+                      - img "Free A confident barber in an apron stands inside a modern salon, showcasing tattoos and style. Stock Photo" [ref=e587]
+                    - generic:
+                      - button "Remove Background" [ref=e591] [cursor=pointer]
+                      - link "Download" [ref=e599] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/8552627/pexels-photo-8552627.jpeg?cs=srgb&dl=pexels-ej-agumbay-698816-8552627.jpg&fm=jpg
+                  - article [ref=e606]:
+                    - link [ref=e607] [cursor=pointer]:
+                      - /url: /photo/barber-holding-scissors-20302331/
+                      - img "Free Barber with scissors wearing apron, ready for a haircut in Nouakchott. Stock Photo" [ref=e608]
+                    - generic:
+                      - button "Remove Background" [ref=e612] [cursor=pointer]
+                      - link "Download" [ref=e620] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/20302331/pexels-photo-20302331.jpeg?cs=srgb&dl=pexels-ben-khatry-430197437-20302331.jpg&fm=jpg
+                  - article [ref=e627]:
+                    - link [ref=e628] [cursor=pointer]:
+                      - /url: /photo/man-at-hairdresser-11169551/
+                      - img "Free Barber styling client's hair in a contemporary shop, showcasing grooming and care. Stock Photo" [ref=e629]
+                    - generic:
+                      - button "Crop" [ref=e633] [cursor=pointer]
+                      - link "Download" [ref=e641] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/11169551/pexels-photo-11169551.jpeg?cs=srgb&dl=pexels-mk7-bober-41368449-11169551.jpg&fm=jpg
+                  - article [ref=e648]:
+                    - link [ref=e649] [cursor=pointer]:
+                      - /url: /photo/man-getting-a-beard-cut-3998413/
+                      - img "Free Man receiving a beard trim at a contemporary barbershop, focusing on grooming and style. Stock Photo" [ref=e650]
+                    - generic:
+                      - button "Remove Background" [ref=e654] [cursor=pointer]
+                      - link "Download" [ref=e662] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/3998413/pexels-photo-3998413.jpeg?cs=srgb&dl=pexels-cottonbro-3998413.jpg&fm=jpg
+                  - article [ref=e669]:
+                    - link [ref=e670] [cursor=pointer]:
+                      - /url: /photo/hands-of-barber-on-man-head-13758248/
+                      - img "Free Close-up of a barber styling hair of a male client using scissors and comb in a dim-lit barbershop. Stock Photo" [ref=e671]
+                    - generic:
+                      - button "Retouch" [ref=e675] [cursor=pointer]
+                      - link "Download" [ref=e683] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/13758248/pexels-photo-13758248.jpeg?cs=srgb&dl=pexels-kordanalev-274126666-13758248.jpg&fm=jpg
+                  - article [ref=e690]:
+                    - link [ref=e691] [cursor=pointer]:
+                      - /url: /photo/man-in-white-and-black-striped-veil-having-a-haircut-3998404/
+                      - img "Free A stylish bearded man getting a haircut in a modern barbershop. Stock Photo" [ref=e692]
+                    - generic:
+                      - button "Edit" [ref=e696] [cursor=pointer]
+                      - link "Download" [ref=e704] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/3998404/pexels-photo-3998404.jpeg?cs=srgb&dl=pexels-cottonbro-3998404.jpg&fm=jpg
+                  - article [ref=e711]:
+                    - link [ref=e712] [cursor=pointer]:
+                      - /url: /photo/man-sitting-on-barber-chair-2174112/
+                      - img "Free Man with tattoos sitting in a barber chair, thoughtful expression in a tattoo parlor. Stock Photo" [ref=e713]
+                    - generic:
+                      - button "Edit" [ref=e717] [cursor=pointer]
+                      - link "Download" [ref=e725] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/2174112/pexels-photo-2174112.jpeg?cs=srgb&dl=pexels-th2city-2174112.jpg&fm=jpg
+                  - article [ref=e732]:
+                    - link [ref=e733] [cursor=pointer]:
+                      - /url: /photo/a-man-having-a-haircut-10775072/
+                      - img "Free A detailed black and white image of a haircut being done with a clipper. Stock Photo" [ref=e734]
+                    - generic:
+                      - button "Adjust Colors" [ref=e738] [cursor=pointer]
+                      - link "Download" [ref=e746] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/10775072/pexels-photo-10775072.jpeg?cs=srgb&dl=pexels-vitalyagorbachev-10775072.jpg&fm=jpg
+                  - article [ref=e753]:
+                    - link [ref=e754] [cursor=pointer]:
+                      - /url: /photo/man-in-black-hat-and-gray-blazer-3998430/
+                      - img "Free A barber stylishly trims a customer's beard in a modern barbershop setting. Stock Photo" [ref=e755]
+                    - generic:
+                      - button "Remove Background" [ref=e759] [cursor=pointer]
+                      - link "Download" [ref=e767] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/3998430/pexels-photo-3998430.jpeg?cs=srgb&dl=pexels-cottonbro-3998430.jpg&fm=jpg
+                  - article [ref=e774]:
+                    - link [ref=e775] [cursor=pointer]:
+                      - /url: /photo/a-man-in-white-button-up-shirt-8867400/
+                      - img "Free Barber focusing as he styles a client's hair in a modern barber shop setting. Stock Photo" [ref=e776]
+                    - generic:
+                      - button "Edit" [ref=e780] [cursor=pointer]
+                      - link "Download" [ref=e788] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/8867400/pexels-photo-8867400.jpeg?cs=srgb&dl=pexels-cristian-rojas-8867400.jpg&fm=jpg
+                  - article [ref=e795]:
+                    - link [ref=e796] [cursor=pointer]:
+                      - /url: /photo/portrait-of-man-sitting-in-barbershop-chair-4625619/
+                      - img "Free Bearded man sitting in a modern barbershop for a haircut and styling session. Stock Photo" [ref=e797]
+                    - generic:
+                      - button "Remove Background" [ref=e801] [cursor=pointer]
+                      - link "Download" [ref=e809] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/4625619/pexels-photo-4625619.jpeg?cs=srgb&dl=pexels-shkrabaanthony-4625619.jpg&fm=jpg
+                  - article [ref=e816]:
+                    - link [ref=e817] [cursor=pointer]:
+                      - /url: /photo/man-in-long-sleeve-white-shirt-standing-in-a-barber-shop-3998391/
+                      - img "Free Barber in casual attire with hat and towel preparing for haircut in a trendy barbershop. Stock Photo" [ref=e818]
+                    - generic:
+                      - button "Add Text" [ref=e822] [cursor=pointer]
+                      - link "Download" [ref=e830] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/3998391/pexels-photo-3998391.jpeg?cs=srgb&dl=pexels-cottonbro-3998391.jpg&fm=jpg
+                  - article [ref=e837]:
+                    - link [ref=e838] [cursor=pointer]:
+                      - /url: /photo/a-man-leaning-on-a-wall-with-signage-6339919/
+                      - img "Free A man reflects thoughtfully in a dark room beside a neon sign. Stock Photo" [ref=e839]
+                    - generic:
+                      - button "Remove Background" [ref=e843] [cursor=pointer]
+                      - link "Download" [ref=e851] [cursor=pointer]:
+                        - /url: https://images.pexels.com/photos/6339919/pexels-photo-6339919.jpeg?cs=srgb&dl=pexels-lucianphotography-6339919.jpg&fm=jpg
+              - button "Load More" [ref=e856] [cursor=pointer]
+    - contentinfo [ref=e859]:
+      - separator [ref=e860]
+      - generic [ref=e861]:
+        - generic [ref=e862]:
+          - heading "Where stories come together." [level=2] [ref=e863]
+          - generic [ref=e864]:
+            - link "iOS" [ref=e865] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/pexels/id1434330413/
+            - link "Android" [ref=e868] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.pexels.app
+          - list [ref=e871]:
+            - listitem [ref=e872]:
+              - link "Instagram" [ref=e873] [cursor=pointer]:
+                - /url: https://www.instagram.com/pexels/
+            - listitem [ref=e876]:
+              - link "Threads" [ref=e877] [cursor=pointer]:
+                - /url: https://www.threads.net/@pexels/
+            - listitem [ref=e880]:
+              - link "YouTube" [ref=e881] [cursor=pointer]:
+                - /url: https://www.youtube.com/pexelsphotos/
+            - listitem [ref=e884]:
+              - link "TikTok" [ref=e885] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@pexels/
+            - listitem [ref=e888]:
+              - link "LinkedIn" [ref=e889] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/pexels/
+            - listitem [ref=e892]:
+              - link "X" [ref=e893] [cursor=pointer]:
+                - /url: https://x.com/pexels/
+        - generic [ref=e896]:
+          - list [ref=e897]:
+            - heading "Pexels" [level=3] [ref=e898]
+            - listitem [ref=e899]:
+              - link "Free Stock Photos" [ref=e900] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e901]:
+              - link "Free Videos" [ref=e902] [cursor=pointer]:
+                - /url: /videos/
+            - listitem [ref=e903]:
+              - link "Popular searches" [ref=e904] [cursor=pointer]:
+                - /url: /popular-searches/
+            - listitem [ref=e905]:
+              - link "Collections" [ref=e906] [cursor=pointer]:
+                - /url: /discover/
+            - listitem [ref=e907]:
+              - link "Challenges" [ref=e908] [cursor=pointer]:
+                - /url: /challenges/
+            - listitem [ref=e909]:
+              - link "Leaderboard" [ref=e910] [cursor=pointer]:
+                - /url: /leaderboard/
+            - listitem [ref=e911]:
+              - link "Other plugins & apps" [ref=e912] [cursor=pointer]:
+                - /url: /pro/
+          - list [ref=e913]:
+            - heading "Company" [level=3] [ref=e914]
+            - listitem [ref=e915]:
+              - link "About" [ref=e916] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e917]:
+              - link "Blog" [ref=e918] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e919]:
+              - link "Help Center" [ref=e920] [cursor=pointer]:
+                - /url: https://help.pexels.com/hc/en-us
+            - listitem [ref=e921]:
+              - link "Report content" [ref=e922] [cursor=pointer]:
+                - /url: /report/
+            - listitem [ref=e923]:
+              - link "Become a Hero" [ref=e924] [cursor=pointer]:
+                - /url: /hero/
+            - listitem [ref=e925]:
+              - link "Partner with Pexels" [ref=e926] [cursor=pointer]:
+                - /url: /become-a-partner/
+            - listitem [ref=e927]:
+              - link "Image & Video API" [ref=e928] [cursor=pointer]:
+                - /url: /api/
+            - listitem [ref=e929]: Sign Up
+        - list [ref=e930]:
+          - listitem [ref=e931]:
+            - heading "Free Stock Photos" [level=3] [ref=e932]
+          - listitem [ref=e933]:
+            - generic [ref=e935]:
+              - link "4K wallpaper" [ref=e937] [cursor=pointer]:
+                - /url: /search/4k%20wallpaper/
+              - link "Nature photos" [ref=e938] [cursor=pointer]:
+                - /url: /search/nature/
+              - link "Desktop wallpaper" [ref=e939] [cursor=pointer]:
+                - /url: /search/desktop%20wallpaper/
+              - link "Flower photos" [ref=e940] [cursor=pointer]:
+                - /url: /search/flowers/
+              - link "HD wallpaper" [ref=e941] [cursor=pointer]:
+                - /url: /search/hd%20wallpaper/
+              - link "Mobile wallpaper" [ref=e942] [cursor=pointer]:
+                - /url: /search/mobile%20wallpaper/
+              - link "Dark photos" [ref=e943] [cursor=pointer]:
+                - /url: /search/dark/
+              - link "Black and white photography" [ref=e944] [cursor=pointer]:
+                - /url: /search/black%20and%20white/
+              - link "Black background" [ref=e945] [cursor=pointer]:
+                - /url: /search/black%20background/
+              - link "Sunset photos" [ref=e946] [cursor=pointer]:
+                - /url: /search/sunset/
+              - link "Landscape photos" [ref=e947] [cursor=pointer]:
+                - /url: /search/landscape/
+              - link "Cat photos" [ref=e948] [cursor=pointer]:
+                - /url: /search/cat/
+      - generic [ref=e950]:
+        - generic [ref=e951]: © 2026 Pexels
+        - generic [ref=e953]:
+          - link "Terms of Use" [ref=e955] [cursor=pointer]:
+            - /url: /terms-of-service/
+          - link "Privacy Policy" [ref=e956] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "License" [ref=e957] [cursor=pointer]:
+            - /url: /license/
+          - link "Imprint" [ref=e958] [cursor=pointer]:
+            - /url: /imprint/
+          - link "Cookies Policy" [ref=e959] [cursor=pointer]:
+            - /url: /cookies/
+          - button "Cookie Settings" [ref=e960] [cursor=pointer]
+        - button "English" [ref=e963] [cursor=pointer]
+      - separator [ref=e968]
+  - alert [ref=e969]
+  - status [ref=e970]: "[object Object] has been selected."

@@ -1,0 +1,9 @@
+[    2324ms] [LOG] %cmetric: color:gray {pageLabel: Search-Photos, spaPageLabel: Search-Photos, name: TTFB, entries: Array(1), value: 1574.300000000745} @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[    2324ms] [LOG] %cusr: color:gray {locale: es-XM} @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[    2324ms] [LOG] %croute_data: color:gray Search-Photos @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[  147790ms] [LOG] %cmetric: color:gray {pageLabel: Search-Photos, spaPageLabel: Search-Photos, name: CLS, entries: Array(0), value: 0} @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[  147791ms] [LOG] %cusr: color:gray {locale: es-XM} @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[  147791ms] [LOG] %croute_data: color:gray Search-Photos @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[  147793ms] [LOG] %cmetric: color:gray {pageLabel: Search-Photos, spaPageLabel: Search-Photos, name: LCP, entries: Array(1), value: 2192} @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[  147793ms] [LOG] %cusr: color:gray {locale: es-XM} @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5
+[  147794ms] [LOG] %croute_data: color:gray Search-Photos @ https://unsplash.com/a/es-XM/i.f2deb79fd7.js:5

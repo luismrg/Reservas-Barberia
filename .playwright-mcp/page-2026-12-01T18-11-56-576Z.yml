@@ -1,0 +1,410 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e6]:
+      - link [ref=e8] [cursor=pointer]:
+        - /url: /
+      - search [ref=e13]:
+        - generic [ref=e14]:
+          - button "Photos" [ref=e16] [cursor=pointer]
+          - searchbox "Search for free photos" [ref=e24]: young dominican barber portrait
+          - button [ref=e26] [cursor=pointer]
+      - generic [ref=e30]:
+        - link "Explore" [ref=e32] [cursor=pointer]:
+          - /url: /discover/
+        - link "License" [ref=e36] [cursor=pointer]:
+          - /url: /license/
+        - button [ref=e39] [cursor=pointer]
+        - button "Join" [ref=e42] [cursor=pointer]
+    - main [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e50]:
+          - paragraph [ref=e52] [cursor=pointer]: Any
+          - paragraph [ref=e57] [cursor=pointer]: Horizontal
+          - paragraph [ref=e62] [cursor=pointer]: Vertical
+          - paragraph [ref=e67] [cursor=pointer]: Square
+        - generic [ref=e71]:
+          - paragraph [ref=e73] [cursor=pointer]: Any
+          - paragraph [ref=e75] [cursor=pointer]: "0"
+          - paragraph [ref=e80] [cursor=pointer]: "1"
+          - paragraph [ref=e85] [cursor=pointer]: "2"
+          - paragraph [ref=e90] [cursor=pointer]: 3+
+        - generic [ref=e94]:
+          - paragraph [ref=e96] [cursor=pointer]: Any
+          - paragraph [ref=e101] [cursor=pointer]: Baby
+          - paragraph [ref=e106] [cursor=pointer]: Child
+          - paragraph [ref=e111] [cursor=pointer]: Teenager
+          - paragraph [ref=e116] [cursor=pointer]: Adult
+          - paragraph [ref=e121] [cursor=pointer]: Senior adult
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - generic [ref=e126] [cursor=pointer]
+            - slider [ref=e128] [cursor=pointer]
+            - slider [ref=e129] [cursor=pointer]
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - paragraph [ref=e132]: Minimum
+              - paragraph [ref=e133]: 1,080px
+            - generic [ref=e134]:
+              - paragraph [ref=e135]: Maximum
+              - paragraph [ref=e136]: 20,000px+
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - generic [ref=e141] [cursor=pointer]
+            - slider [ref=e143] [cursor=pointer]
+            - slider [ref=e144] [cursor=pointer]
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - paragraph [ref=e147]: Minimum
+              - paragraph [ref=e148]: 1,080px
+            - generic [ref=e149]:
+              - paragraph [ref=e150]: Maximum
+              - paragraph [ref=e151]: 20,000px+
+        - generic [ref=e155]:
+          - button [ref=e156] [cursor=pointer]:
+            - textbox [ref=e162]:
+              - /placeholder: Enter hex code
+          - button [ref=e165] [cursor=pointer]:
+            - textbox [ref=e171]: "#000000"
+        - generic [ref=e175]:
+          - paragraph [ref=e177] [cursor=pointer]: Any
+          - paragraph [ref=e182] [cursor=pointer]: Last 24 hours
+          - paragraph [ref=e187] [cursor=pointer]: Last week
+          - paragraph [ref=e192] [cursor=pointer]: Last month
+          - paragraph [ref=e197] [cursor=pointer]: Last year
+        - main "main-content" [ref=e198]:
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - heading "Choose your language:" [level=5] [ref=e201]
+              - generic [ref=e203]:
+                - link "English English" [ref=e205] [cursor=pointer]:
+                  - /url: /search/young%20dominican%20barber%20portrait/
+                  - generic [ref=e206]:
+                    - img "English" [ref=e207]
+                    - generic [ref=e208]: English
+                - link "Español Español" [ref=e209] [cursor=pointer]:
+                  - /url: /es-es/buscar/young%20dominican%20barber%20portrait/
+                  - generic [ref=e210]:
+                    - img "Español" [ref=e211]
+                    - generic [ref=e212]: Español
+                - button [ref=e213] [cursor=pointer]
+            - heading "Free Young Dominican Barber Portrait Photos" [level=1] [ref=e220]
+            - generic [ref=e223]:
+              - link "Photos 10K" [ref=e225] [cursor=pointer]:
+                - /url: /search/young%20dominican%20barber%20portrait/
+                - text: Photos
+                - generic [ref=e226]: 10K
+              - link "Videos 10K" [ref=e227] [cursor=pointer]:
+                - /url: /search/videos/young%20dominican%20barber%20portrait/
+                - text: Videos
+                - generic [ref=e228]: 10K
+              - link "Users 10K" [ref=e229] [cursor=pointer]:
+                - /url: /search/users/young%20dominican%20barber%20portrait/
+                - text: Users
+                - generic [ref=e230]: 10K
+            - generic [ref=e232]:
+              - button "Filters" [ref=e234] [cursor=pointer]
+              - separator [ref=e241]
+              - generic [ref=e245]:
+                - link [ref=e247] [cursor=pointer]:
+                  - /url: /search/barbershop%20interior/
+                  - img "barbershop interior" [ref=e248]
+                  - generic [ref=e249]:
+                    - paragraph [ref=e250]: barbershop interior
+                    - paragraph [ref=e251]: 386K
+                - link [ref=e252] [cursor=pointer]:
+                  - /url: /search/barber%20cutting%20hair/
+                  - img "barber cutting hair" [ref=e253]
+                  - generic [ref=e254]:
+                    - paragraph [ref=e255]: barber cutting hair
+                    - paragraph [ref=e256]: 439K
+                - link [ref=e257] [cursor=pointer]:
+                  - /url: /search/barber%20shop/
+                  - img "barber shop" [ref=e258]
+                  - generic [ref=e259]:
+                    - paragraph [ref=e260]: barber shop
+                    - paragraph [ref=e261]: 114K
+                - link [ref=e262] [cursor=pointer]:
+                  - /url: /search/barber%20haircut/
+                  - img "barber haircut" [ref=e263]
+                  - generic [ref=e264]:
+                    - paragraph [ref=e265]: barber haircut
+                    - paragraph [ref=e266]: 5K
+                - link [ref=e267] [cursor=pointer]:
+                  - /url: /search/black%20woman%20portrait/
+                  - img "black woman portrait" [ref=e268]
+                  - generic [ref=e269]:
+                    - paragraph [ref=e270]: black woman portrait
+                    - paragraph [ref=e271]: 10K
+                - link [ref=e272] [cursor=pointer]:
+                  - /url: /search/barber/
+                  - img "barber" [ref=e273]
+                  - generic [ref=e274]:
+                    - paragraph [ref=e275]: barber
+                    - paragraph [ref=e276]: 7K
+                - link [ref=e277] [cursor=pointer]:
+                  - /url: /search/black%20business%20man/
+                  - img "black business man" [ref=e278]
+                  - generic [ref=e279]:
+                    - paragraph [ref=e280]: black business man
+                    - paragraph [ref=e281]: 998K
+                - link [ref=e282] [cursor=pointer]:
+                  - /url: /search/%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9/
+                  - img "طبيعة" [ref=e283]
+                  - generic [ref=e284]:
+                    - paragraph [ref=e285]: طبيعة
+                    - paragraph [ref=e286]: 5K
+                - img [ref=e287] [cursor=pointer]
+            - generic [ref=e290]:
+              - generic [ref=e292]:
+                - generic [ref=e293]:
+                  - article [ref=e297]:
+                    - link [ref=e298] [cursor=pointer]:
+                      - /url: /photo/young-man-getting-a-haircut-in-barbershop-35157693/
+                      - img "Free A young man in a barbershop receiving a haircut, showcasing modern grooming in a classic setting. Stock Photo" [ref=e299]
+                  - article [ref=e305]:
+                    - link [ref=e306] [cursor=pointer]:
+                      - /url: /photo/black-and-white-portrait-of-boy-getting-haircut-40434670/
+                      - img "Free Monochrome image of a young boy receiving a stylish haircut outdoors, emphasizing expression. Stock Photo" [ref=e307]
+                  - article [ref=e313]:
+                    - link [ref=e314] [cursor=pointer]:
+                      - /url: /photo/a-barber-wearing-an-apron-with-pocket-7919442/
+                      - img "Free Young barber checking tools in apron. Professional and focused. Stock Photo" [ref=e315]
+                  - article [ref=e321]:
+                    - link [ref=e322] [cursor=pointer]:
+                      - /url: /photo/hairdresser-and-customer-19331701/
+                      - img "Free A barber and his client during a haircut session against a green background. Stock Photo" [ref=e323]
+                  - article [ref=e329]:
+                    - link [ref=e330] [cursor=pointer]:
+                      - /url: /photo/barber-holding-scissors-20302331/
+                      - img "Free Barber with scissors wearing apron, ready for a haircut in Nouakchott. Stock Photo" [ref=e331]
+                  - article [ref=e337]:
+                    - link [ref=e338] [cursor=pointer]:
+                      - /url: /photo/street-barber-creating-stylish-haircuts-outdoors-41059310/
+                      - img "Free A barber giving a stylish haircut to a young man on an urban street, portraying outdoor barber culture. Stock Photo" [ref=e339]
+                  - article [ref=e345]:
+                    - link [ref=e346] [cursor=pointer]:
+                      - /url: /photo/a-barber-trimming-a-boy-s-hair-7697366/
+                      - img "Free Barber in a white shirt carefully trimming a boy's hair at a salon. Stock Photo" [ref=e347]
+                  - article [ref=e353]:
+                    - link [ref=e354] [cursor=pointer]:
+                      - /url: /photo/no-fio-da-navalha-27870053/
+                      - img "Free Street barber haircutting a customer in an urban environment, showcasing everyday life. Stock Photo" [ref=e355]
+                  - article [ref=e361]:
+                    - link [ref=e362] [cursor=pointer]:
+                      - /url: /photo/photo-of-a-man-getting-a-haircut-7447152/
+                      - img "Free Close-up of a barber giving a haircut with scissors and comb in a modern salon. Stock Photo" [ref=e363]
+                - generic [ref=e366]:
+                  - article [ref=e370]:
+                    - link [ref=e371] [cursor=pointer]:
+                      - /url: /photo/a-cute-boy-looking-at-himself-at-the-mirror-7697718/
+                      - img "Free A young boy in a barbershop chair examines his new haircut using a handheld mirror. Stock Photo" [ref=e372]
+                  - article [ref=e378]:
+                    - link [ref=e379] [cursor=pointer]:
+                      - /url: /photo/a-barber-with-tattoos-8552627/
+                      - img "Free A confident barber in an apron stands inside a modern salon, showcasing tattoos and style. Stock Photo" [ref=e380]
+                  - article [ref=e386]:
+                    - link [ref=e387] [cursor=pointer]:
+                      - /url: /photo/a-child-wearing-a-barber-s-cape-7697356/
+                      - img "Free A child receives a haircut in a barbershop, wearing a cape, with a focus on the process. Stock Photo" [ref=e388]
+                  - article [ref=e394]:
+                    - link [ref=e395] [cursor=pointer]:
+                      - /url: /photo/street-barber-giving-fresh-haircut-to-young-man-35998297/
+                      - img "Free A street barber creatively shaves a young man's hair while an audience watches in a lively outdoor setting. Stock Photo" [ref=e396]
+                  - article [ref=e402]:
+                    - link [ref=e403] [cursor=pointer]:
+                      - /url: /photo/street-barbershop-black-and-white-portrait-37836118/
+                      - img "Free Black and white photo of a young boy getting a haircut in a street barbershop. Stock Photo" [ref=e404]
+                  - article [ref=e410]:
+                    - link [ref=e411] [cursor=pointer]:
+                      - /url: /photo/young-boy-getting-haircut-in-urban-barbershop-29317628/
+                      - img "Free A young boy gets a haircut in an urban barbershop, showcasing grooming and childhood experiences. Stock Photo" [ref=e412]
+                  - link [ref=e416] [cursor=pointer]:
+                    - /url: /collections/portraits-rs32squ/
+                    - article [ref=e417]:
+                      - list [ref=e419]:
+                        - listitem [ref=e420]
+                        - listitem [ref=e422]
+                        - listitem [ref=e424]
+                      - generic [ref=e426]:
+                        - heading "Portraits" [level=4] [ref=e427]
+                        - paragraph [ref=e431]: "111"
+                  - article [ref=e435]:
+                    - link [ref=e436] [cursor=pointer]:
+                      - /url: /photo/man-sitting-on-a-barber-chair-7697386/
+                      - img "Free Man sitting comfortably in a barber chair inside a cozy barber shop. Stock Photo" [ref=e437]
+                  - article [ref=e443]:
+                    - link [ref=e444] [cursor=pointer]:
+                      - /url: /photo/hairdresser-holding-scissors-20302333/
+                      - img "Free Smiling barber in an apron holding scissors, ready for grooming. Perfect for fashion or lifestyle themes. Stock Photo" [ref=e445]
+                - generic [ref=e448]:
+                  - generic [ref=e450]:
+                    - generic [ref=e452]:
+                      - link [ref=e453] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own young dominican barber portrait content with Canva" [ref=e454]
+                      - link [ref=e455] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own young dominican barber portrait content with Canva" [ref=e456]
+                      - link [ref=e457] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own young dominican barber portrait content with Canva" [ref=e458]
+                      - link [ref=e459] [cursor=pointer]:
+                        - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                        - img "Create your own young dominican barber portrait content with Canva" [ref=e460]
+                    - link [ref=e461] [cursor=pointer]:
+                      - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                      - paragraph [ref=e464]: Bring your ideas to life with Canva AI
+                    - link "Get started for free" [ref=e465] [cursor=pointer]:
+                      - /url: https://www.canva.com/signup?referrer=pexels&utm_source=pexels&utm_medium=partner&utm_campaign=aigc_pexelscampaign&signupRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner&loginRedirect=%2F%3Fxcut%3DeyJBIjoicGV4ZWxzIiwiQiI6W3siQT8iOiJBIiwiUVAiOiJIaWdoIHF1YWxpdHkgc3RvY2sgcGhvdG8gb2YgeW91bmcgZG9taW5pY2FuIGJhcmJlciBwb3J0cmFpdCwgcHJvZmVzc2lvbmFsIGxpZ2h0aW5nLCBzaGFycCBmb2N1cywgbmF0dXJhbCBjb2xvcnMsIHJlYWxpc3RpYyBkZXRhaWwsIG1vZGVybiBjb21wb3NpdGlvbiwgY29tbWVyY2lhbCB1c2Ugc3RhbmRhcmQsIGVkaXRvcmlhbCBzdHlsZSwgdWx0cmEgSEQsIGNsZWFuIGJhY2tncm91bmQifV19%26no_deep_link%3Dtrue%26continue_in_browser%3Dtrue%26utm_source%3Dpexels%26utm_campaign%3Daigc_pexelscampaign%26utm_medium%3Dpartner
+                  - article [ref=e471]:
+                    - link [ref=e472] [cursor=pointer]:
+                      - /url: /photo/kid-having-his-haircut-7697350/
+                      - img "Free Adorable boy with curly hair enjoys a haircut at a barber shop. Stock Photo" [ref=e473]
+                  - article [ref=e479]:
+                    - link [ref=e480] [cursor=pointer]:
+                      - /url: /photo/man-in-white-button-up-shirt-talking-to-the-boy-7697361/
+                      - img "Free A barber cutting a young boy's hair inside a barbershop. Smiling interactions create a warm atmosphere. Stock Photo" [ref=e481]
+                  - article [ref=e487]:
+                    - link [ref=e488] [cursor=pointer]:
+                      - /url: /photo/candid-black-and-white-street-barber-scene-40434669/
+                      - img "Free Street barber cutting boy's hair with flag-style cape. Stock Photo" [ref=e489]
+                  - article [ref=e495]:
+                    - link [ref=e496] [cursor=pointer]:
+                      - /url: /photo/man-in-a-barbers-shop-getting-his-beard-trimmed-19140177/
+                      - img "Free A man getting a precise beard trim at a barber shop, showcasing meticulous grooming and hairstyle. Stock Photo" [ref=e497]
+                  - article [ref=e503]:
+                    - link [ref=e504] [cursor=pointer]:
+                      - /url: /photo/a-boy-having-his-hair-cut-by-a-barber-7697364/
+                      - img "Free A young boy receives a haircut in an urban barbershop, capturing a moment of grooming. Stock Photo" [ref=e505]
+                  - article [ref=e511]:
+                    - link [ref=e512] [cursor=pointer]:
+                      - /url: /photo/young-boy-getting-a-haircut-outdoors-37836122/
+                      - img "Free Barber giving a stylish haircut to a young boy outdoors in natural light. Stock Photo" [ref=e513]
+                  - article [ref=e519]:
+                    - link [ref=e520] [cursor=pointer]:
+                      - /url: /photo/barber-giving-haircut-in-cozy-barbershop-29317630/
+                      - img "Free A barber skillfully trims a young boy's hair in a cozy, dimly-lit barbershop setting. Stock Photo" [ref=e521]
+              - button "Load More" [ref=e525] [cursor=pointer]
+    - contentinfo [ref=e528]:
+      - separator [ref=e529]
+      - generic [ref=e530]:
+        - generic [ref=e531]:
+          - heading "Where stories come together." [level=2] [ref=e532]
+          - generic [ref=e533]:
+            - link "Download on iOS" [ref=e534] [cursor=pointer]:
+              - /url: https://itunes.apple.com/us/app/pexels/id1434330413/
+            - link "Download on Android" [ref=e537] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.pexels.app
+          - list [ref=e540]:
+            - listitem [ref=e541]:
+              - link "Instagram" [ref=e542] [cursor=pointer]:
+                - /url: https://www.instagram.com/pexels/
+            - listitem [ref=e545]:
+              - link "Threads" [ref=e546] [cursor=pointer]:
+                - /url: https://www.threads.net/@pexels/
+            - listitem [ref=e549]:
+              - link "YouTube" [ref=e550] [cursor=pointer]:
+                - /url: https://www.youtube.com/pexelsphotos/
+            - listitem [ref=e553]:
+              - link "TikTok" [ref=e554] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@pexels/
+            - listitem [ref=e557]:
+              - link "LinkedIn" [ref=e558] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/pexels/
+            - listitem [ref=e561]:
+              - link "X" [ref=e562] [cursor=pointer]:
+                - /url: https://x.com/pexels/
+        - generic [ref=e565]:
+          - list [ref=e566]:
+            - heading "Pexels" [level=3] [ref=e567]
+            - listitem [ref=e568]:
+              - link "Free Stock Photos" [ref=e569] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e570]:
+              - link "Free Videos" [ref=e571] [cursor=pointer]:
+                - /url: /videos/
+            - listitem [ref=e572]:
+              - link "Popular searches" [ref=e573] [cursor=pointer]:
+                - /url: /popular-searches/
+            - listitem [ref=e574]:
+              - link "Collections" [ref=e575] [cursor=pointer]:
+                - /url: /discover/
+            - listitem [ref=e576]:
+              - link "Challenges" [ref=e577] [cursor=pointer]:
+                - /url: /challenges/
+            - listitem [ref=e578]:
+              - link "Leaderboard" [ref=e579] [cursor=pointer]:
+                - /url: /leaderboard/
+            - listitem [ref=e580]:
+              - link "Other plugins & apps" [ref=e581] [cursor=pointer]:
+                - /url: /pro/
+          - list [ref=e582]:
+            - heading "Company" [level=3] [ref=e583]
+            - listitem [ref=e584]:
+              - link "About" [ref=e585] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e586]:
+              - link "Blog" [ref=e587] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e588]:
+              - link "Help Center" [ref=e589] [cursor=pointer]:
+                - /url: https://help.pexels.com/hc/en-us
+            - listitem [ref=e590]:
+              - link "Report content" [ref=e591] [cursor=pointer]:
+                - /url: /report/
+            - listitem [ref=e592]:
+              - link "Become a Hero" [ref=e593] [cursor=pointer]:
+                - /url: /hero/
+            - listitem [ref=e594]:
+              - link "Partner with Pexels" [ref=e595] [cursor=pointer]:
+                - /url: /become-a-partner/
+            - listitem [ref=e596]:
+              - link "Image & Video API" [ref=e597] [cursor=pointer]:
+                - /url: /api/
+            - listitem [ref=e598]: Sign Up
+        - list [ref=e599]:
+          - listitem [ref=e600]:
+            - heading "Free Stock Photos" [level=3] [ref=e601]
+          - listitem [ref=e602]:
+            - generic [ref=e604]:
+              - link "4K wallpaper" [ref=e606] [cursor=pointer]:
+                - /url: /search/4k%20wallpaper/
+              - link "Nature photos" [ref=e607] [cursor=pointer]:
+                - /url: /search/nature/
+              - link "Desktop wallpaper" [ref=e608] [cursor=pointer]:
+                - /url: /search/desktop%20wallpaper/
+              - link "Flower photos" [ref=e609] [cursor=pointer]:
+                - /url: /search/flowers/
+              - link "HD wallpaper" [ref=e610] [cursor=pointer]:
+                - /url: /search/hd%20wallpaper/
+              - link "Mobile wallpaper" [ref=e611] [cursor=pointer]:
+                - /url: /search/mobile%20wallpaper/
+              - link "Dark photos" [ref=e612] [cursor=pointer]:
+                - /url: /search/dark/
+              - link "Black and white photography" [ref=e613] [cursor=pointer]:
+                - /url: /search/black%20and%20white/
+              - link "Black background" [ref=e614] [cursor=pointer]:
+                - /url: /search/black%20background/
+              - link "Sunset photos" [ref=e615] [cursor=pointer]:
+                - /url: /search/sunset/
+              - link "Landscape photos" [ref=e616] [cursor=pointer]:
+                - /url: /search/landscape/
+              - link "Cat photos" [ref=e617] [cursor=pointer]:
+                - /url: /search/cat/
+      - generic [ref=e619]:
+        - generic [ref=e620]: © 2026 Pexels
+        - generic [ref=e622]:
+          - link "Terms of Use" [ref=e624] [cursor=pointer]:
+            - /url: /terms-of-service/
+          - link "Privacy Policy" [ref=e625] [cursor=pointer]:
+            - /url: /privacy-policy/
+          - link "License" [ref=e626] [cursor=pointer]:
+            - /url: /license/
+          - link "Imprint" [ref=e627] [cursor=pointer]:
+            - /url: /imprint/
+          - link "Cookies Policy" [ref=e628] [cursor=pointer]:
+            - /url: /cookies/
+          - button "Cookie Settings" [ref=e629] [cursor=pointer]
+        - button "English" [ref=e632] [cursor=pointer]
+      - separator [ref=e637]
+  - alert [ref=e638]

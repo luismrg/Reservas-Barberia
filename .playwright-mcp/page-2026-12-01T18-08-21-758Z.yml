@@ -1,0 +1,48 @@
+- generic [ref=e4]:
+  - navigation [ref=e5]:
+    - link "Página de inicio de Unsplash" [ref=e8] [cursor=pointer]:
+      - /url: /es
+      - img "Página de inicio de Unsplash" [ref=e9]
+    - generic [ref=e11]:
+      - link "Iniciar sesión / Registrarse" [ref=e12] [cursor=pointer]:
+        - /url: /es/inicia-sesi%C3%B3n?referrer=%2Fes%2Fs%2Ffotos%2Flatino-barber
+      - button "Idioma" [ref=e15] [cursor=pointer]
+      - button "Menú" [ref=e18] [cursor=pointer]
+  - generic [ref=e21]:
+    - generic [ref=e22]:
+      - navigation [ref=e23]:
+        - search "Encuentra imágenes en todo el sitio" [ref=e25]:
+          - button "Buscar en Unsplash" [ref=e26] [cursor=pointer]
+          - combobox [ref=e29]:
+            - searchbox "Buscar en Unsplash" [ref=e30]: latino barber
+            - listbox
+          - button "Borrar" [ref=e31] [cursor=pointer]
+          - button "Búsqueda visual" [ref=e36] [cursor=pointer]
+      - generic [ref=e39]:
+        - generic [ref=e45]:
+          - list [ref=e46]:
+            - listitem [ref=e47]:
+              - link "Fotos 0":
+                - /url: /es/s/fotos/latino-barber
+                - text: Fotos
+                - generic: "0"
+            - listitem [ref=e48]:
+              - link "Ilustraciones 0" [ref=e49] [cursor=pointer]:
+                - /url: /es/s/ilustraciones/latino-barber
+                - text: Ilustraciones
+                - generic [ref=e52]: "0"
+            - listitem [ref=e53]:
+              - button "Más" [ref=e54] [cursor=pointer]
+          - button "Filtros" [ref=e56] [cursor=pointer]
+        - heading "Latino barber" [level=1] [ref=e62]
+        - generic [ref=e64]:
+          - img "No hay contenido disponible" [ref=e66]
+          - heading "Explora imágenes premium en iStock | Obtén tu descuento ahora" [level=2] [ref=e69]:
+            - text: Explora imágenes premium en iStock
+            - generic [ref=e70]: "| Obtén tu descuento ahora"
+          - generic [ref=e82]:
+            - link [ref=e83] [cursor=pointer]:
+              - /url: /es
+            - paragraph [ref=e86]: Haz algo increíble
+    - generic:
+      - region "Notifications"
